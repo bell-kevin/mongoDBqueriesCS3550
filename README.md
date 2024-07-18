@@ -46,6 +46,8 @@ C:\Program Files\MongoDB\Server\7.0\bin>mongorestore.exe --host=localhost --db=N
 
 C:\Program Files\MongoDB\Server\7.0\bin>
 
+![p](https://github.com/bell-kevin/mongoDBqueriesCS3550/blob/main/mongoDBcompassGUI.PNG)
+
         Download northwind_dump.zip
     Write the following mongo queries for the Northwind database.
         List all the orders in the northwind database. 
