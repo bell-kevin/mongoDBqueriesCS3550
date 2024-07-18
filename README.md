@@ -29,6 +29,14 @@ Note: In Mong DB, field names are case sensitive.
     Use mongorestore.exe to restore the dump of the Northwind database. (20 points)
         Use the dump file to have the database restored. Look at the utility section of the material provided to learn how to use a dump to restore the database. northwind_dump.zip 
 
+
+Microsoft Windows [Version 10.0.19045.3693]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\kevinbell4>cd C:\Program Files\MongoDB\Server\7.0\bin
+
+C:\Program Files\MongoDB\Server\7.0\bin>mongorestore.exe --host=localhost --db=Northwind "c:\temp\northwind\data\Northwind"
+
         Download northwind_dump.zip
     Write the following mongo queries for the Northwind database.
         List all the orders in the northwind database. 
