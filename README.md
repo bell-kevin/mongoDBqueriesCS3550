@@ -36,12 +36,19 @@ Microsoft Windows [Version 10.0.19045.3693]
 C:\Users\kevinbell4>cd C:\Program Files\MongoDB\Server\7.0\bin
 
 C:\Program Files\MongoDB\Server\7.0\bin>mongorestore.exe --host=localhost --db=Northwind2 "C:\Users\kevinbell4\Downloads\northwind"
+
 2024-07-18T10:06:36.791-0600    The --db and --collection flags are deprecated for this use-case; please use --nsInclude instead, i.e. with --nsInclude=${DATABASE}.${COLLECTION}
+
 2024-07-18T10:06:36.793-0600    building a list of collections to restore from C:\Users\kevinbell4\Downloads\northwind dir
+
 2024-07-18T10:06:36.794-0600    reading metadata for Northwind2.orders from C:\Users\kevinbell4\Downloads\northwind\orders.metadata.json
+
 2024-07-18T10:06:36.840-0600    restoring Northwind2.orders from C:\Users\kevinbell4\Downloads\northwind\orders.bson
+
 2024-07-18T10:06:36.857-0600    finished restoring Northwind2.orders (11 documents, 0 failures)
+
 2024-07-18T10:06:36.858-0600    no indexes to restore for collection Northwind2.orders
+
 2024-07-18T10:06:36.858-0600    11 document(s) restored successfully. 0 document(s) failed to restore.
 
 C:\Program Files\MongoDB\Server\7.0\bin>
