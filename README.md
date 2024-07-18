@@ -35,7 +35,7 @@ Microsoft Windows [Version 10.0.19045.3693]
 
 C:\Users\kevinbell4>cd C:\Program Files\MongoDB\Server\7.0\bin
 
-C:\Program Files\MongoDB\Server\7.0\bin>mongorestore.exe --host=localhost --db=Northwind "c:\temp\northwind\data\Northwind"
+C:\Program Files\MongoDB\Server\7.0\bin>mongorestore.exe --host=localhost --db=Northwind "C:\Users\kevinbell4\Downloads\northwind"
 
         Download northwind_dump.zip
     Write the following mongo queries for the Northwind database.
