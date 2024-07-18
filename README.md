@@ -36,6 +36,14 @@ Microsoft Windows [Version 10.0.19045.3693]
 C:\Users\kevinbell4>cd C:\Program Files\MongoDB\Server\7.0\bin
 
 C:\Program Files\MongoDB\Server\7.0\bin>mongorestore.exe --host=localhost --db=Northwind "C:\Users\kevinbell4\Downloads\northwind"
+2024-07-18T09:58:46.278-0600    The --db and --collection flags are deprecated for this use-case; please use --nsInclude instead, i.e. with --nsInclude=${DATABASE}.${COLLECTION}
+2024-07-18T09:58:46.279-0600    building a list of collections to restore from C:\Users\kevinbell4\Downloads\northwind dir
+2024-07-18T09:58:46.281-0600    reading metadata for Northwind.orders from C:\Users\kevinbell4\Downloads\northwind\orders.metadata.json
+2024-07-18T09:58:46.310-0600    finished restoring Northwind.orders (0 documents, 0 failures)
+2024-07-18T09:58:46.310-0600    Failed: Northwind.orders: error creating collection Northwind.orders: error running create command: (DatabaseDifferCase) db already exists with different case already have: [northwind] trying to create [Northwind]
+2024-07-18T09:58:46.310-0600    0 document(s) restored successfully. 0 document(s) failed to restore.
+
+C:\Program Files\MongoDB\Server\7.0\bin>
 
         Download northwind_dump.zip
     Write the following mongo queries for the Northwind database.
